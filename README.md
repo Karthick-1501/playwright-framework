@@ -1,5 +1,7 @@
 # Playwright Boilerplate E2E Framework
 
+[![Playwright Tests](https://github.com/Karthick-1501/playwright-framework/actions/workflows/playwright.yml/badge.svg)](https://github.com/Karthick-1501/playwright-framework/actions/workflows/playwright.yml)
+
 A plug-and-play, 4-layer Playwright JavaScript test automation framework designed for scalability and ease of maintenance.
 
 ## Architecture
