@@ -1,0 +1,25 @@
+{
+  "name": "playwright-boilerplate",
+  "version": "1.0.0",
+  "description": "4-layer Playwright E2E test boilerplate framework",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:debug": "npx playwright test --debug",
+    "test:report": "npx playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "e2e",
+    "automation",
+    "framework",
+    "testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.42.0"
+  }
+}

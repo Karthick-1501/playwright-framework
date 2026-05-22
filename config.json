@@ -1,0 +1,17 @@
+{
+  "environment": "qa",
+  "users": {
+    "standardUser": {
+      "username": "testuser",
+      "password": "Password123!"
+    },
+    "adminUser": {
+      "username": "adminuser",
+      "password": "AdminPassword123!"
+    }
+  },
+  "testData": {
+    "searchQuery": "Playwright Automation",
+    "expectedTitle": "Example Domain"
+  }
+}
